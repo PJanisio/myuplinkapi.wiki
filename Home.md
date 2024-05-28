@@ -1,1 +1,1 @@
-Welcome to the myuplinkapi wiki!
+You should find here more info :)
