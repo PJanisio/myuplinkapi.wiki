@@ -2,13 +2,22 @@ If you run on this page, read [README](https://github.com/PJanisio/myuplinkapi/b
 
 ### Why?
 
+***
+
+
 For my purposes of course and wanted to share with others, as I started to code [Nastran](https://nastran.org)- home web panel for main house components (electricity, heating, IOT) and myuplink api will be soon a successor for nibeuplink and there is still no php class to get and set data on github. Second - I wanted to understand more curl and open api access from scrap. 
 
 ### What is here?
 
+***
+
+
 Some examples, some hints for possible contributors.
 
 ### What is a general idea of this tool?
+
+***
+
 
 At first glance - it had to get, set data for Nibe devices for really newbies. Like, copy paste from github and then use:
 
