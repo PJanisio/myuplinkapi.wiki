@@ -17,7 +17,7 @@ $nibe = new myuplink(__DIR__.'/config.php');
 
         
         //get all possible endpoints, put to array and save to jSON 
-        $nibeGet->getAll();
+        $data = $nibeGet->getAll();
 
     }
 
@@ -29,7 +29,7 @@ In addition this function will also return an array if you doesnt want to work w
 
 ### Let see it in example:
 
-Let`s assume you want to get your current firmware version, so lets **modify last 2 lines of index.php** to make it easier:
+Let`s assume you want to get your current firmware version, so lets **add one line** to make it easier:
 
 ```php
 
@@ -41,7 +41,6 @@ Let`s assume you want to get your current firmware version, so lets **modify las
 
 ```
 
-We have added **$data** variable to save complete array into **$data**, so we can use it in our app later on.
 **But how do you know how to get value from $data?** See below:
 
 ### Debug mode
