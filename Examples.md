@@ -71,7 +71,7 @@ DEBUG [READ]: MyUplink.com answer:object(stdClass)#21 (5) {
 
 And you can use **var_dump** function which is a game changer in php :)
 
-So the syntax in the index file should look like this in index.php:
+So the syntax in the index file should look like this:
 
 
 ```php
@@ -86,7 +86,32 @@ And output:
 
 ```php
 
-array(5) { ["deviceId"]=> string(45) "xxx" ["firmwareId"]=> string(6) "nibe-n" ["currentFwVersion"]=> string(6) "2.27.5" ["pendingFwVersion"]=> string(6) "3.0.10" ["desiredFwVersion"]=> string(6) "3.0.10" }
+array(5) {
+
+["deviceId"]=> string(45) "xxx"
+["firmwareId"]=> string(6) "nibe-n"
+["currentFwVersion"]=> string(6) "2.27.5"
+["pendingFwVersion"]=> string(6) "3.0.10"
+["desiredFwVersion"]=> string(6) "3.0.10"
+
+}
 
 ```
 
+Available var_dump arguments are equal enpoint names in **config.php**:
+
+```php
+
+		    'system'
+		    'devicePoints'
+		    'aidMode'
+		    'device'
+		    'smart-home-cat'
+		    'smart-home-zones'
+		    'smart-home-mode'
+		    'firmware'
+		    'active-alerts'
+		    'all-alerts'
+		    'ping'
+		    'premium'
+```
